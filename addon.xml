@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.video.pathethuis" name="Pathé Thuis" version="0.1.0" provider-name="munnik">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+    <import addon="script.module.requests" version="2.22.0"/>
+    <import addon="script.module.inputstreamhelper" version="0.5.0"/>
+    <import addon="inputstream.adaptive" version="21.0.0"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.service" library="service.py"/>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Play your Pathé Thuis films</summary>
+    <description lang="en_GB">Unofficial addon that plays the films you rented or bought at pathe-thuis.nl, using your own account and the standard Widevine licence flow.</description>
+    <disclaimer lang="en_GB">Not affiliated with or endorsed by Pathé Thuis.</disclaimer>
+    <platform>all</platform>
+    <license>GPL-3.0-only</license>
+    <source>https://github.com/munnik/plugin.video.pathethuis</source>
+    <website>https://www.pathe-thuis.nl</website>
+  </extension>
+</addon>

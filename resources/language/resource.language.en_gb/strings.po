@@ -1,0 +1,61 @@
+# Kodi Media Center language file
+# Addon Name: Pathé Thuis
+# Addon id: plugin.video.pathethuis
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en_GB\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgctxt "#30000"
+msgid "Account"
+msgstr ""
+
+msgctxt "#30001"
+msgid "Session token"
+msgstr ""
+
+msgctxt "#30002"
+msgid "Value of the authenticationToken cookie from a logged-in pathe-thuis.nl browser session."
+msgstr ""
+
+msgctxt "#30010"
+msgid "Enter session token"
+msgstr ""
+
+msgctxt "#30016"
+msgid "Logged in as %s"
+msgstr ""
+
+msgctxt "#30017"
+msgid "The session token was not accepted: %s"
+msgstr ""
+
+msgctxt "#30019"
+msgid "Your session token is missing or no longer valid. Log in at pathe-thuis.nl in a browser and copy the value of the authenticationToken cookie."
+msgstr ""
+
+msgctxt "#30020"
+msgid "You have no films yet."
+msgstr ""
+
+msgctxt "#30022"
+msgid "Playback is only allowed from within the EU without a VPN."
+msgstr ""
+
+msgctxt "#30023"
+msgid "This film started playing on another device. Play it again to continue here."
+msgstr ""
+
+msgctxt "#30024"
+msgid "Could not start playback: %s"
+msgstr ""
+
+msgctxt "#30025"
+msgid "Rental, expires %s"
+msgstr ""
+
+msgctxt "#30026"
+msgid "Widevine is not available, cannot play protected films."
+msgstr ""
